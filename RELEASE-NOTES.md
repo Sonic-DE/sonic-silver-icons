@@ -2,7 +2,7 @@
 
 Silver is SonicDE's own icon theme, giving your apps, folders and settings a clean, consistent look.
 
-## Unreleased
+## 6.33.0 (2026-12-29)
 
 - The Crashed Processes Viewer and crash reporter icons now turn light in Silver Dark, so they stay visible on dark backgrounds.
 
